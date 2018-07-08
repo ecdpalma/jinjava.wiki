@@ -1,4 +1,4 @@
-Welcome to the jinjava wiki!
+It seems to be working with API level >= 24. For API < 24, I think Java Stream would have to be replaced with some Java7 compatible lib (streamsupport or other).
 
 1. Clone and build JUEL
 
